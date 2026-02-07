@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="/CSS/shop.css">
+    <link rel="stylesheet" href="/style.css">
+    <title>TailoredTrends || Shop</title>
+</head>
+<body>
+            <nav class="nav container-lg m-auto mt-4 px-3 border-1 border-bottom">
+        <div class="logo d-flex gap-2 col-9 col-md-6"><i class="fa-solid fa-shirt fs-4 text-info mt-1"></i>
+            <h4>Tailored Trends</h4>
+        </div>
+        <div class="hamburger col-3 justify-content-end d-flex d-md-none "><button class="btn p-0"
+                data-bs-target="#collapsable" data-bs-toggle="collapse"><i class="fa-solid fa-bars"></i></button></div>
+        <div class="links col-12 col-md-6 collapse d-md-block" id="collapsable">
+            <ul class="list-group list-group-horizontal-md gap-2">
+                <li class="list-group-item border-0"><a href="/index.html" class="text-decoration-none text-dark">Home</a></li>
+                <li class="list-group-item border-0"><a href="/index.html" class="text-decoration-none text-dark">About</a></li>
+                <li class="list-group-item border-0 active"><a href="/HTML/shop.html" class="text-decoration-none text-white">Shop</a></li>
+                <li class="list-group-item border-0"><a href="/HTML/contact.html" class="text-decoration-none text-dark">Contact</a></li>
+                <li class="list-group-item border-0"><a href="/index.html" class="text-decoration-none text-dark">Cart</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container vh-100 filter">
+        <div class="row gap-2">
+            <div class="col-3 border p-3 rounded-1 mt-3">
+                <h2>Filters</h2>
+                <hr>
+                <strong class="mb-2">Brand</strong>
+                <div class="form-check d-flex gap-3 mb-2 mt-3">
+                    <input type="checkbox" id="chanel" name="chanel" class="form-check-input fs-5">
+                    <label for="chanel">Chanel</label>
+                </div>
+                  <div class="form-check d-flex gap-3 mb-2">
+                    <input type="checkbox" id="Gucci" name="Gucci" class="form-check-input fs-5">
+                    <label for="Gucci">Gucci</label>
+                </div>
+                  <div class="form-check d-flex gap-3 mb-2">
+                    <input type="checkbox" id="Zara" name="Zara" class="form-check-input fs-5">
+                    <label for="Zara">Zara</label>
+                </div>
+                  <div class="form-check d-flex gap-3 mb-2">
+                    <input type="checkbox" id="Ralph-lauren" name="Ralph-lauren" class="form-check-input fs-5">
+                    <label for="Ralph-lauren">Ralph lauren</label>
+                </div>
+                  <div class="form-check d-flex gap-3 mb-2">
+                    <input type="checkbox" id="Louis-Vuitton" name="Louis-Vuitton" class="form-check-input fs-5">
+                    <label for="Louis-Vuitton">Louis Vuitton</label>
+                </div>
+                 <hr>
+                 <select name="types" id="typeOfCloth" class="form-select">
+                    <option value="Shirt">Shirt</option>
+                    <option value="Trouser">Trouser</option>
+                    <option value="Jeans">Jeans</option>
+                    <option value="Polo">Polo</option>
+                    <option value="Suit">Suit</option>
+                    <option value="Tuxedo">Tuxedo</option>
+                    <option value="Jackets">Jackets</option>
+                    <option value="Dress Shirt">Dress Shirt</option>
+                    <option value="SweatShirt">SweatShirt</option>
+                    <option value="Hoodie">Hoodie</option>
+                 </select>
+                 <hr>
+                <strong class="mb-2">Price</strong>
+
+                <div class="form-check d-flex gap-2">
+                    <input type="number" class="price form-control" id="min-price" placeholder="Min">
+                    <input type="number" class="price form-control" id="min-price" placeholder="Max">
+                </div>
+
+            </div>
+            <div class="container mt-4 col-8">
+  <div class="row g-4" id="cardContainer"></div>
+           </div>
+
+<hr>
+<div class="buttons container d-flex justify-content-end gap-2 mt-4">
+  <button class="btn btn-outline-dark" id="prevBtn"><</button>
+  <button class="btn btn-outline-dark page-btn active">1</button>
+  <button class="btn btn-outline-dark page-btn">2</button>
+  <button class="btn btn-outline-dark page-btn">3</button>
+  <button class="btn btn-outline-dark" id="nextBtn">></button>
+</div>
+
+
+
+    <script src="/JS/Card-data.js"></script>
+    <script src="/JS/cards.js"></script>
+</body>
+</html>
